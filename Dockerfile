@@ -61,6 +61,7 @@ RUN tlmgr option repository https://mirror.ctan.org/systems/texlive/tlnet \
         collection-plaingeneric \
         stix2-otf \
         libertinus-fonts \
-        newcomputermodern
+        newcomputermodern \
+        fontsetup
 
 WORKDIR /work
