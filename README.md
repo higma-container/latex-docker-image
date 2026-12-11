@@ -6,12 +6,29 @@ LaTex を利用する CI やビルド環境などで使用できます。
 
 ## パッケージ
 
-- texlive … 基本 + 推奨パッケージ一式
-- texlive-latex-extra … listings、xcolor、tcolorbox などコード表示系を含む
-- texlive-fonts-recommended … 標準的なフォント一式
-- texlive-lang-japanese … 日本語組版(upLaTeX/LuaTeX-ja)
-- texlive-luatex … LuaLaTeXエンジン(日本語+コードハイライトの組み合わせで使いやすい)
-- latexmkは … LaTeXのビルドを自動化するPerl製のツール
+```bash
+perl ./install-tl --no-interaction --scheme=basic
+```
+
+```bash
+tlmgr install \
+        collection-langjapanese \
+        collection-binextra \
+        collection-context \
+        collection-fontsrecommended \
+        collection-fontutils \
+        collection-langenglish \
+        collection-langjapanese \
+        collection-latex \
+        collection-latexrecommended \
+        collection-luatex \
+        collection-mathscience \
+        collection-metapost \
+        collection-plaingeneric \
+        stix2-otf \
+        libertinus-fonts \
+        newcomputermodern
+```
 
 ## Supported Platforms
 
