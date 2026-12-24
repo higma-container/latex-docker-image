@@ -29,11 +29,7 @@ tlmgr install \
         libertinus-fonts \
         newcomputermodern \
         fontsetup \
-        tcolorbox \
-        pdfcol \
-        tikzfill \
-        answers \
-        standalone
+        tcolorbox
 ```
 
 ## Supported Platforms
