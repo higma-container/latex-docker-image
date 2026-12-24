@@ -27,7 +27,13 @@ tlmgr install \
         collection-plaingeneric \
         stix2-otf \
         libertinus-fonts \
-        newcomputermodern
+        newcomputermodern \
+        fontsetup \
+        tcolorbox \
+        pdfcol \
+        tikzfill \
+        answers \
+        standalone
 ```
 
 ## Supported Platforms
