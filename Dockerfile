@@ -19,6 +19,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
     xz-utils \
     poppler-utils \
     fontconfig \
+    mupdf-tools \
     && rm -rf /var/lib/apt/lists/*
 
 # TeX Live ネットインストーラを取得し、非対話でインストール
@@ -62,6 +63,11 @@ RUN tlmgr option repository https://mirror.ctan.org/systems/texlive/tlnet \
         stix2-otf \
         libertinus-fonts \
         newcomputermodern \
-        fontsetup
+        fontsetup \
+        tcolorbox \
+        pdfcol \
+        tikzfill \
+        answers \
+        standalone
 
 WORKDIR /work
