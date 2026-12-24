@@ -45,52 +45,26 @@ RUN arch_name="$(uname -m)"; \
 ENV PATH="/opt/texbin:${PATH}"
 
 # 日本語組版（jlreq / luatexja 等）に必要なコレクションを追加
-# RUN tlmgr option repository https://mirror.ctan.org/systems/texlive/tlnet \
-#     && tlmgr install \
-#         collection-langjapanese \
-#         collection-binextra \
-#         collection-context \
-#         collection-fontsrecommended \
-#         collection-fontutils \
-#         collection-langenglish \
-#         collection-langjapanese \
-#         collection-latex \
-#         collection-latexrecommended \
-#         collection-luatex \
-#         collection-mathscience \
-#         collection-metapost \
-#         collection-plaingeneric \
-#         stix2-otf \
-#         libertinus-fonts \
-#         newcomputermodern \
-#         fontsetup \
-#         tcolorbox \
-#         pdfcol \
-#         tikzfill \
-#         answers \
-#         standalone
-RUN tlmgr option repository https://ftp.jaist.ac.jp/pub/CTAN/systems/texlive/tlnet \
- && tlmgr install --repository https://ftp.jaist.ac.jp/pub/CTAN/systems/texlive/tlnet \
-    collection-langjapanese \
-    collection-binextra \
-    collection-context \
-    collection-fontsrecommended \
-    collection-fontutils \
-    collection-langenglish \
-    collection-latex \
-    collection-latexrecommended \
-    collection-luatex \
-    collection-mathscience \
-    collection-metapost \
-    collection-plaingeneric \
-    stix2-otf \
-    libertinus-fonts \
-    newcomputermodern \
-    fontsetup \
-    tcolorbox \
-    pdfcol \
-    tikzfill \
-    answers \
-    standalone
+RUN tlmgr option repository https://mirror.ctan.org/systems/texlive/tlnet \
+    && tlmgr install \
+        collection-langjapanese \
+        collection-binextra \
+        collection-context \
+        collection-fontsrecommended \
+        collection-fontutils \
+        collection-langenglish \
+        collection-langjapanese \
+        collection-latex \
+        collection-latexrecommended \
+        collection-luatex \
+        collection-mathscience \
+        collection-metapost \
+        collection-plaingeneric \
+        stix2-otf \
+        libertinus-fonts \
+        newcomputermodern \
+        fontsetup \
+        tcolorbox
+
 
 WORKDIR /work
