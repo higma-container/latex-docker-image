@@ -17,9 +17,6 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
     perl \
     tar \
     xz-utils \
-    poppler-utils \
-    fontconfig \
-    mupdf-tools \
     && rm -rf /var/lib/apt/lists/*
 
 # TeX Live ネットインストーラを取得し、非対話でインストール
@@ -29,7 +26,7 @@ RUN set -eux; \
     curl -fsSL https://mirror.ctan.org/systems/texlive/tlnet/install-tl-unx.tar.gz -o install-tl-unx.tar.gz; \
     tar -xzf install-tl-unx.tar.gz; \
     cd install-tl-*; \
-    perl ./install-tl --no-interaction --scheme=basic; \
+    perl ./install-tl --no-interaction --no-doc-install --no-src-install　--scheme=basic; \
     rm -rf "$tmp_dir"
 
 # アーキテクチャに応じた TeX Live バイナリディレクトリを PATH に追加
@@ -59,12 +56,6 @@ RUN tlmgr option repository https://mirror.ctan.org/systems/texlive/tlnet \
         collection-luatex \
         collection-mathscience \
         collection-metapost \
-        collection-plaingeneric \
-        stix2-otf \
-        libertinus-fonts \
-        newcomputermodern \
-        fontsetup \
-        tcolorbox
-
+        collection-plaingeneric
 
 WORKDIR /work
