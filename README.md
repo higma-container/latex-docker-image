@@ -7,7 +7,7 @@ LaTex を利用する CI やビルド環境などで使用できます。
 ## パッケージ
 
 ```bash
-perl ./install-tl --no-interaction --no-doc-install --no-src-install　--scheme=basic
+perl ./install-tl --no-interaction --no-doc-install --no-src-install --scheme=basic
 ```
 
 ```bash
