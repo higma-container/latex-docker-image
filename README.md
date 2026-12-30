@@ -7,7 +7,7 @@ LaTex を利用する CI やビルド環境などで使用できます。
 ## パッケージ
 
 ```bash
-perl ./install-tl --no-interaction --scheme=basic
+perl ./install-tl --no-interaction --no-doc-install --no-src-install　--scheme=basic
 ```
 
 ```bash
@@ -24,12 +24,7 @@ tlmgr install \
         collection-luatex \
         collection-mathscience \
         collection-metapost \
-        collection-plaingeneric \
-        stix2-otf \
-        libertinus-fonts \
-        newcomputermodern \
-        fontsetup \
-        tcolorbox
+        collection-plaingeneric
 ```
 
 ## Supported Platforms
